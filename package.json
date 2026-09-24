@@ -1,0 +1,14 @@
+{
+  "name": "bot-maintenance",
+  "version": "1.0.0",
+  "description": "Discord maintenance bot - /maintenance, /backup, /restore, Components v2 and custom statuses",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "wx4y",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.27.0"
+  }
+}
